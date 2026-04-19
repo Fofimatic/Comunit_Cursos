@@ -1,0 +1,46 @@
+{
+  "titulo": "Introduccion a Power Automate",
+  "objetivo": "Que los participantes identifiquen casos reales donde Power Automate reemplaza tareas manuales y construyan su primer flujo end-to-end.",
+  "publico_objetivo": "Analistas y lideres de procesos con experiencia basica en Office 365.",
+  "duracion_total_min": 60,
+  "temas": [
+    {
+      "titulo": "¿Que es Power Automate y por que importa?",
+      "contenido": [
+        "Definicion sencilla: un orquestador de tareas repetitivas.",
+        "Tipos de flujos: automatizados, instantaneos, programados y de procesos de negocio.",
+        "Ejemplos reales en ComunIT: aprobaciones, notificaciones, integracion con SharePoint."
+      ],
+      "imagen_sugerida": "Captura del portal make.powerautomate.com",
+      "libreto": "Vamos a empezar por lo basico. Power Automate es, en terminos simples, un orquestador: cuando pasa X, ejecuta Y. Lo importante no es la herramienta, es el tipo de problema que resuelve. Piensen en esa tarea que hacen todos los lunes y les toma una hora — ese es el candidato perfecto.\n\nHay cuatro familias de flujos que vamos a usar: automatizados (responden a eventos), instantaneos (se disparan con un boton), programados (corren en un horario) y de procesos de negocio (guian a una persona paso a paso).\n\nEn ComunIT lo usamos para aprobaciones, alertas y para pegar sistemas que no hablan entre si. Vamos a ver un ejemplo concreto en la siguiente diapositiva."
+    },
+    {
+      "titulo": "Construir el primer flujo: del correo a Teams",
+      "contenido": [
+        "Trigger: llega un correo con asunto especifico.",
+        "Condicion: el remitente es del dominio del cliente.",
+        "Accion: enviar mensaje a un canal de Teams con los datos clave.",
+        "Ejecutar, probar y revisar el historial de ejecuciones."
+      ],
+      "imagen_sugerida": "Diagrama del flujo correo -> condicion -> Teams",
+      "libreto": "Ahora lo vamos a hacer juntos. Abran el portal. El flujo que vamos a construir tiene tres piezas: un disparador, una condicion y una accion.\n\nDisparador: 'cuando llegue un correo nuevo'. Condicion: 'si el remitente termina en @cliente.com'. Accion: 'publicar un mensaje en el canal de Ventas de Teams'. Denle construir, prueben con un correo real y revisen el historial. Si algo falla, ahi aparece el detalle — ese panel es su mejor amigo."
+    },
+    {
+      "titulo": "Buenas practicas y proximos pasos",
+      "contenido": [
+        "Nombrar los flujos con un patron (area_proceso_version).",
+        "Documentar el proposito en la descripcion del flujo.",
+        "Separar entornos: pruebas vs produccion.",
+        "Monitorear fallos con alertas por correo."
+      ],
+      "libreto": "Antes de cerrar, tres consejos que les van a evitar dolores de cabeza. Primero, nombren los flujos con un estandar — cuando tengan 30, van a agradecerselo. Segundo, cualquier flujo que importe va a produccion solo despues de probarse en un entorno aparte. Y tercero, activen alertas: si algo falla a las 3am, prefieren enterarse por correo, no por el jefe."
+    }
+  ],
+  "cierre": {
+    "mensaje": "Hoy vieron que automatizar no es magia — es identificar el patron y conectar las piezas correctas. La primera automatizacion siempre es la mas dificil; la decima ya es natural.",
+    "preguntas": [
+      "¿Que proceso de su semana seria el primer candidato a automatizar?",
+      "¿Que les genera dudas sobre llevarlo a produccion?"
+    ]
+  }
+}
